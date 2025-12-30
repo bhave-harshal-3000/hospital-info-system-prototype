@@ -6,7 +6,7 @@ A role-based Hospital Information System prototype demonstrating an end-to-end O
 Reception → Doctor → Nurse → Pharmacy → Billing
 
 ## 🛠️ Tech Stack
-React · Node.js / Spring Boot · PostgreSQL · Redis · Docker
+React · Node.js · PostgreSQL · Redis · TypeScript · Docker
 
 ## ▶️ Run Locally
 
